@@ -1,0 +1,11 @@
+# 编译输出
+bin/
+obj/
+
+# Visual Studio 本地用户配置
+*.user
+.vs/
+
+# 其它
+*.suo
+*.cache
